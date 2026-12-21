@@ -11,7 +11,7 @@
 [![Bản mới nhất](https://img.shields.io/github/v/release/trgkyle/browser-automation?label=T%E1%BA%A3i%20v%E1%BB%81&color=10b981)](https://github.com/trgkyle/browser-automation/releases/latest)
 ![Nền tảng](https://img.shields.io/badge/n%E1%BB%81n%20t%E1%BA%A3ng-Windows%2010%20%2F%2011%20x64-0078d4)
 [![Lượt tải](https://img.shields.io/github/downloads/trgkyle/browser-automation/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=6b7280)](https://github.com/trgkyle/browser-automation/releases)
-<!-- virustotal-badge:start -->[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-6b7280?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5)<!-- virustotal-badge:end -->
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F73-10b981?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5)
 
 </div>
 
@@ -70,9 +70,7 @@ App tự kiểm tra bản mới và cập nhật ngay trong app. Thỉnh thoản
 
 App hoàn toàn không chứa virus, mã độc hay theo dõi. Mỗi bản phát hành đều được kiểm tra để bạn tự xem:
 
-<!-- virustotal:start -->
-**Bản cài mới nhất**: [![VirusTotal](https://img.shields.io/badge/VirusTotal-report-6b7280?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5) `Browser Automation Setup 1.0.0.exe` · SHA-256 `52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5`
-<!-- virustotal:end -->
+**Bản cài mới nhất**: [![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F73-10b981?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5) `Browser Automation Setup 1.0.0.exe` · SHA-256 `52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5`
 
 - **Báo cáo VirusTotal**: mỗi [bản phát hành](https://github.com/trgkyle/browser-automation/releases) đều ghi **SHA-256** của file cài và link kết quả quét trên VirusTotal (hơn 70 phần mềm diệt virus).
 - **Kiểm tra file của bạn là bản gốc**: mở PowerShell, chạy lệnh dưới đây rồi so kết quả với SHA-256 trong ghi chú phát hành. Trùng nhau nghĩa là file của bạn đúng là file đã được quét.
