@@ -14,6 +14,8 @@
 
 </div>
 
+<p align="center"><img src="assets/screenshots/profiles.png" alt="Quản lý profile" width="900" /></p>
+
 ---
 
 ## Tải về
@@ -21,6 +23,16 @@
 1. Mở [**bản phát hành mới nhất**](https://github.com/trgkyle/browser-automation/releases/latest).
 2. Ở mục **Assets**, tải file `Browser Automation Setup <phiên bản>.exe`.
 3. Chạy file cài đặt và làm theo hướng dẫn. App tự tạo lối tắt ngoài màn hình.
+
+## Ảnh chụp màn hình
+
+**Quản lý proxy**: kiểm tra IP, quốc gia, loại IP và độ trễ chỉ một chạm.
+
+<img src="assets/screenshots/proxies.png" alt="" width="900" />
+
+**Tự động hóa**: mô tả việc cần làm, AI tự viết và chạy thử kịch bản.
+
+<img src="assets/screenshots/automation.png" alt="" width="900" />
 
 ## Tính năng
 

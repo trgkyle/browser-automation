@@ -14,6 +14,8 @@
 
 </div>
 
+<p align="center"><img src="assets/screenshots/profiles.png" alt="配置文件管理" width="900" /></p>
+
 ---
 
 ## 下载
@@ -21,6 +23,16 @@
 1. 打开[**最新版本**](https://github.com/trgkyle/browser-automation/releases/latest)。
 2. 在 **Assets** 中下载 `Browser Automation Setup <版本号>.exe`。
 3. 运行安装程序并按提示操作，安装后会自动创建桌面快捷方式。
+
+## 截图
+
+**代理管理**：一键检测 IP、国家、类型和延迟。
+
+<img src="assets/screenshots/proxies.png" alt="" width="900" />
+
+**自动化**：描述任务，AI 自动编写并测试脚本。
+
+<img src="assets/screenshots/automation.png" alt="" width="900" />
 
 ## 功能
 

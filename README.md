@@ -14,6 +14,8 @@
 
 </div>
 
+<p align="center"><img src="assets/screenshots/profiles.png" alt="Profiles" width="900" /></p>
+
 ---
 
 ## Download
@@ -21,6 +23,16 @@
 1. Open the [**latest release**](https://github.com/trgkyle/browser-automation/releases/latest).
 2. Under **Assets**, download `Browser Automation Setup <version>.exe`.
 3. Run the installer and follow the steps. A desktop shortcut is created for you.
+
+## Screenshots
+
+**Proxy manager**: check IP, country, type and latency in one click.
+
+<img src="assets/screenshots/proxies.png" alt="" width="900" />
+
+**Automation**: describe the task, the AI writes and tests the script.
+
+<img src="assets/screenshots/automation.png" alt="" width="900" />
 
 ## Features
 
