@@ -10,7 +10,6 @@
 
 [![最新版本](https://img.shields.io/github/v/release/trgkyle/browser-automation?label=%E4%B8%8B%E8%BD%BD&color=10b981)](https://github.com/trgkyle/browser-automation/releases/latest)
 ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%20%2F%2011%20x64-0078d4)
-[![下载量](https://img.shields.io/github/downloads/trgkyle/browser-automation/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=6b7280)](https://github.com/trgkyle/browser-automation/releases)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F73-10b981?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5)
 
 </div>
@@ -23,14 +22,10 @@
 2. 在 **Assets** 中下载 `Browser Automation Setup <版本号>.exe`。
 3. 运行安装程序并按提示操作，安装后会自动创建桌面快捷方式。
 
-> [!NOTE]
-> 如果 Windows SmartScreen 提示"Windows 已保护你的电脑"，请点击**更多信息** → **仍要运行**。安装程序目前尚未进行代码签名。
-
-应用会自动检查新版本，并可在应用内直接更新。旧版本有时会停止使用并要求更新，更新免费，只需点一下。
-
 ## 功能
 
 ### 配置文件（Profile）
+
 - 可创建任意数量的浏览器配置文件。每个配置文件拥有独立的 Cookie、登录状态、历史记录和存储，彼此完全隔离。
 - 可使用 **Google Chrome**、**Microsoft Edge** 或 **Chromium** 打开。
 - 每个配置文件拥有独立且固定的 Canvas 和音频指纹。
@@ -39,6 +34,7 @@
 - **手动登录模式**：以普通方式启动浏览器，不启用自动化，登录账号时验证码最少。
 
 ### 代理
+
 - 支持粘贴常见格式的代理列表：`host:port`、`host:port:user:pass`、`http://user:pass@host:port`、`socks5://...`。
 - 支持 HTTP 和 SOCKS5，可带或不带账号密码。
 - 一键检测代理：出口 IP、国家、延迟以及 IP 类型（**住宅**、**数据中心**或**移动**）。
@@ -46,6 +42,7 @@
 - 登录用户可使用**免费公共代理**。
 
 ### 自动化与 AI
+
 - 编写可在任意配置文件上运行的脚本：像真人一样点击、输入、滚动、等待和读取页面。
 - **AI 帮你写脚本。** 描述任务后，AI 会查看页面、编写代码、试运行并自动修复。
 - AI 仅在编写脚本时消耗 token，写好后脚本自行运行。
@@ -54,41 +51,29 @@
 - 可在多个配置文件上同时运行脚本，并实时查看日志。
 
 ### 扩展程序与资源
+
 - Chrome 扩展只需安装一次（来自 Chrome 应用商店或 `.crx` / `.zip` 文件），所有配置文件均可使用。
 - 在应用中保存图片、视频等文件，供脚本使用（例如随机上传一张图片）。
 
 ### 20 种语言
+
 - 界面支持 English, Tiếng Việt, 简体中文, 한국어, 日本語, Español, Português, Français, Deutsch, Italiano, Nederlands, Русский, Türkçe, العربية, اردو, हिन्दी, বাংলা, Bahasa Indonesia, ไทย, Filipino。
 - 首次启动时自动跟随电脑语言，可随时在**设置**或侧边栏底部的语言菜单中切换。
 - AI 助手会使用你选择的语言回复、命名脚本并记录运行日志。
 
-### 账号（可选）
-- 无需账号即可使用全部功能。配置文件、扩展程序和文件始终保存在你的电脑上。
-- 登录后可在多台电脑间同步脚本和代理，并使用免费公共代理。
-
 ## 安全吗？
 
-本应用不含任何病毒、恶意软件或跟踪程序。每个版本都经过检测，你可以自行查看：
+**我们承诺：**本应用不含任何病毒、恶意软件或跟踪程序。每个版本都经过 VirusTotal 上 70 多款杀毒引擎扫描，你可以自行查看：
 
-**最新安装程序**: [![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F73-10b981?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5) `Browser Automation Setup 1.0.0.exe` · SHA-256 `52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5`
-
-- **VirusTotal 报告**：每个[发布版本](https://github.com/trgkyle/browser-automation/releases)都会列出安装程序的 **SHA-256** 以及 VirusTotal 扫描结果链接（70 多款杀毒引擎）。
-- **确认你下载的是原版文件**：在 PowerShell 中运行下面的命令，将结果与发布说明中的 SHA-256 对比。两者一致，说明你的文件正是被扫描过的那个文件。
-
-  ```powershell
-  Get-FileHash "$env:USERPROFILE\Downloads\Browser Automation Setup <版本号>.exe" -Algorithm SHA256
-  ```
-
-- **关于警告**：安装程序目前尚未进行代码签名，因此 Windows SmartScreen 可能提示"无法识别的应用"，VirusTotal 上偶尔也会有一两款不太知名的引擎出于谨慎误报。这在新的、未签名的应用（尤其是控制浏览器的应用）中很常见，并不代表文件被感染。请查看完整的 VirusTotal 报告：知名引擎（Microsoft、Kaspersky、ESET、Bitdefender 等）均显示安全。
-- 请只从本仓库的 **Releases** 页面下载。
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F73-10b981?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5) **[查看最新版本的 VirusTotal 报告](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5)**
 
 ## 系统要求
 
-| | |
-|---|---|
-| 操作系统 | Windows 10 或 11，64 位 |
-| 浏览器 | 已安装 Google Chrome 或 Microsoft Edge。Chromium 可在应用内下载。 |
-| 磁盘 | 应用约 500 MB，另需配置文件所占空间 |
+|          |                                                                   |
+| -------- | ----------------------------------------------------------------- |
+| 操作系统 | Windows 10 或 11，64 位                                           |
+| 浏览器   | 已安装 Google Chrome 或 Microsoft Edge。Chromium 可在应用内下载。 |
+| 磁盘     | 应用约 500 MB，另需配置文件所占空间                               |
 
 ## 快速上手
 
