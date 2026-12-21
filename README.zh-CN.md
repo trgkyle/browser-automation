@@ -11,6 +11,7 @@
 [![最新版本](https://img.shields.io/github/v/release/trgkyle/browser-automation?label=%E4%B8%8B%E8%BD%BD&color=10b981)](https://github.com/trgkyle/browser-automation/releases/latest)
 ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%20%2F%2011%20x64-0078d4)
 [![下载量](https://img.shields.io/github/downloads/trgkyle/browser-automation/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=6b7280)](https://github.com/trgkyle/browser-automation/releases)
+<!-- virustotal-badge:start -->[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-6b7280?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5)<!-- virustotal-badge:end -->
 
 </div>
 
@@ -68,6 +69,10 @@
 ## 安全吗？
 
 本应用不含任何病毒、恶意软件或跟踪程序。每个版本都经过检测，你可以自行查看：
+
+<!-- virustotal:start -->
+**最新安装程序**: [![VirusTotal](https://img.shields.io/badge/VirusTotal-report-6b7280?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5) `Browser Automation Setup 1.0.0.exe` · SHA-256 `52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5`
+<!-- virustotal:end -->
 
 - **VirusTotal 报告**：每个[发布版本](https://github.com/trgkyle/browser-automation/releases)都会列出安装程序的 **SHA-256** 以及 VirusTotal 扫描结果链接（70 多款杀毒引擎）。
 - **确认你下载的是原版文件**：在 PowerShell 中运行下面的命令，将结果与发布说明中的 SHA-256 对比。两者一致，说明你的文件正是被扫描过的那个文件。

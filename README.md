@@ -11,6 +11,7 @@
 [![Latest release](https://img.shields.io/github/v/release/trgkyle/browser-automation?label=Download&color=10b981)](https://github.com/trgkyle/browser-automation/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078d4)
 [![Downloads](https://img.shields.io/github/downloads/trgkyle/browser-automation/total?color=6b7280)](https://github.com/trgkyle/browser-automation/releases)
+<!-- virustotal-badge:start -->[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-6b7280?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5)<!-- virustotal-badge:end -->
 
 </div>
 
@@ -68,6 +69,10 @@ The app checks for new versions on its own and can update itself from inside the
 ## Is it safe?
 
 The app contains no viruses, malware or tracking. Every release is checked so you can see for yourself:
+
+<!-- virustotal:start -->
+**Latest installer**: [![VirusTotal](https://img.shields.io/badge/VirusTotal-report-6b7280?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5) `Browser Automation Setup 1.0.0.exe` · SHA-256 `52d51a2c8a0b9c734b542f84257392a76dfe8785c84be784924c32f5b0cb5dc5`
+<!-- virustotal:end -->
 
 - **VirusTotal report**: each [release](https://github.com/trgkyle/browser-automation/releases) lists the installer's **SHA-256** and a link to its VirusTotal scan (70+ antivirus engines).
 - **Check that your file is the real one**: in PowerShell, run the command below and compare the result with the SHA-256 in the release notes. If they match, your file is exactly the one that was scanned.
