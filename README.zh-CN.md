@@ -8,9 +8,9 @@
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · **简体中文**
 
-[![最新版本](https://img.shields.io/github/v/release/trgkyle/agent-antidetect-browser?label=%E4%B8%8B%E8%BD%BD&color=10b981)](https://github.com/trgkyle/agent-antidetect-browser/releases/latest)
+[![最新版本](https://img.shields.io/github/v/release/trgkyle/browser-automation?label=%E4%B8%8B%E8%BD%BD&color=10b981)](https://github.com/trgkyle/browser-automation/releases/latest)
 ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%20%2F%2011%20x64-0078d4)
-[![下载量](https://img.shields.io/github/downloads/trgkyle/agent-antidetect-browser/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=6b7280)](https://github.com/trgkyle/agent-antidetect-browser/releases)
+[![下载量](https://img.shields.io/github/downloads/trgkyle/browser-automation/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=6b7280)](https://github.com/trgkyle/browser-automation/releases)
 
 </div>
 
@@ -18,14 +18,14 @@
 
 ## 下载
 
-1. 打开[**最新版本**](https://github.com/trgkyle/agent-antidetect-browser/releases/latest)。
+1. 打开[**最新版本**](https://github.com/trgkyle/browser-automation/releases/latest)。
 2. 在 **Assets** 中下载 `Browser Automation Setup <版本号>.exe`。
 3. 运行安装程序并按提示操作，安装后会自动创建桌面快捷方式。
 
 > [!NOTE]
 > 如果 Windows SmartScreen 提示"Windows 已保护你的电脑"，请点击**更多信息** → **仍要运行**。安装程序目前尚未进行代码签名。
 
-应用会自动检查新版本，并可在应用内直接更新。
+应用会自动检查新版本，并可在应用内直接更新。旧版本有时会停止使用并要求更新，更新免费，只需点一下。
 
 ## 功能
 
@@ -65,6 +65,20 @@
 - 无需账号即可使用全部功能。配置文件、扩展程序和文件始终保存在你的电脑上。
 - 登录后可在多台电脑间同步脚本和代理，并使用免费公共代理。
 
+## 安全吗？
+
+本应用不含任何病毒、恶意软件或跟踪程序。每个版本都经过检测，你可以自行查看：
+
+- **VirusTotal 报告**：每个[发布版本](https://github.com/trgkyle/browser-automation/releases)都会列出安装程序的 **SHA-256** 以及 VirusTotal 扫描结果链接（70 多款杀毒引擎）。
+- **确认你下载的是原版文件**：在 PowerShell 中运行下面的命令，将结果与发布说明中的 SHA-256 对比。两者一致，说明你的文件正是被扫描过的那个文件。
+
+  ```powershell
+  Get-FileHash "$env:USERPROFILE\Downloads\Browser Automation Setup <版本号>.exe" -Algorithm SHA256
+  ```
+
+- **关于警告**：安装程序目前尚未进行代码签名，因此 Windows SmartScreen 可能提示"无法识别的应用"，VirusTotal 上偶尔也会有一两款不太知名的引擎出于谨慎误报。这在新的、未签名的应用（尤其是控制浏览器的应用）中很常见，并不代表文件被感染。请查看完整的 VirusTotal 报告：知名引擎（Microsoft、Kaspersky、ESET、Bitdefender 等）均显示安全。
+- 请只从本仓库的 **Releases** 页面下载。
+
 ## 系统要求
 
 | | |
@@ -103,7 +117,7 @@
 <details>
 <summary><b>如何反馈问题或提出功能建议？</b></summary>
 
-请提交 [issue](https://github.com/trgkyle/agent-antidetect-browser/issues)，并注明应用版本（显示在左侧菜单底部）和复现步骤。
+请提交 [issue](https://github.com/trgkyle/browser-automation/issues)，并注明应用版本（显示在左侧菜单底部）和复现步骤。
 </details>
 
 ## 合理使用

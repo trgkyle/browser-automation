@@ -8,9 +8,9 @@
 
 [English](README.md) · **Tiếng Việt** · [简体中文](README.zh-CN.md)
 
-[![Bản mới nhất](https://img.shields.io/github/v/release/trgkyle/agent-antidetect-browser?label=T%E1%BA%A3i%20v%E1%BB%81&color=10b981)](https://github.com/trgkyle/agent-antidetect-browser/releases/latest)
+[![Bản mới nhất](https://img.shields.io/github/v/release/trgkyle/browser-automation?label=T%E1%BA%A3i%20v%E1%BB%81&color=10b981)](https://github.com/trgkyle/browser-automation/releases/latest)
 ![Nền tảng](https://img.shields.io/badge/n%E1%BB%81n%20t%E1%BA%A3ng-Windows%2010%20%2F%2011%20x64-0078d4)
-[![Lượt tải](https://img.shields.io/github/downloads/trgkyle/agent-antidetect-browser/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=6b7280)](https://github.com/trgkyle/agent-antidetect-browser/releases)
+[![Lượt tải](https://img.shields.io/github/downloads/trgkyle/browser-automation/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=6b7280)](https://github.com/trgkyle/browser-automation/releases)
 
 </div>
 
@@ -18,14 +18,14 @@
 
 ## Tải về
 
-1. Mở [**bản phát hành mới nhất**](https://github.com/trgkyle/agent-antidetect-browser/releases/latest).
+1. Mở [**bản phát hành mới nhất**](https://github.com/trgkyle/browser-automation/releases/latest).
 2. Ở mục **Assets**, tải file `Browser Automation Setup <phiên bản>.exe`.
 3. Chạy file cài đặt và làm theo hướng dẫn. App tự tạo lối tắt ngoài màn hình.
 
 > [!NOTE]
 > Nếu Windows SmartScreen báo "Windows protected your PC", bấm **More info** → **Run anyway**. File cài đặt hiện chưa được ký số.
 
-App tự kiểm tra bản mới và cập nhật ngay trong app.
+App tự kiểm tra bản mới và cập nhật ngay trong app. Thỉnh thoảng phiên bản cũ sẽ ngừng hoạt động và yêu cầu cập nhật; cập nhật miễn phí, chỉ một lần bấm.
 
 ## Tính năng
 
@@ -65,6 +65,20 @@ App tự kiểm tra bản mới và cập nhật ngay trong app.
 - Không cần tài khoản vẫn dùng đầy đủ. Profile, tiện ích và file luôn nằm trên máy bạn.
 - Đăng nhập để đồng bộ kịch bản, proxy giữa các máy và dùng proxy public miễn phí.
 
+## App có an toàn không?
+
+App hoàn toàn không chứa virus, mã độc hay theo dõi. Mỗi bản phát hành đều được kiểm tra để bạn tự xem:
+
+- **Báo cáo VirusTotal**: mỗi [bản phát hành](https://github.com/trgkyle/browser-automation/releases) đều ghi **SHA-256** của file cài và link kết quả quét trên VirusTotal (hơn 70 phần mềm diệt virus).
+- **Kiểm tra file của bạn là bản gốc**: mở PowerShell, chạy lệnh dưới đây rồi so kết quả với SHA-256 trong ghi chú phát hành. Trùng nhau nghĩa là file của bạn đúng là file đã được quét.
+
+  ```powershell
+  Get-FileHash "$env:USERPROFILE\Downloads\Browser Automation Setup <phiên bản>.exe" -Algorithm SHA256
+  ```
+
+- **Về các cảnh báo**: file cài chưa được ký số nên Windows SmartScreen có thể báo "ứng dụng không xác định", và đôi khi một vài phần mềm diệt virus ít tên tuổi trên VirusTotal báo nhầm cho chắc. Chuyện này hay gặp với app mới chưa ký số (nhất là app điều khiển trình duyệt), không có nghĩa file bị nhiễm. Hãy xem toàn bộ báo cáo VirusTotal: các phần mềm lớn (Microsoft, Kaspersky, ESET, Bitdefender...) đều báo sạch.
+- Chỉ tải app từ trang **Releases** của repo này.
+
 ## Yêu cầu
 
 | | |
@@ -103,7 +117,7 @@ Bạn có thể chọn một thư mục bất kỳ làm dữ liệu cho profile.
 <details>
 <summary><b>Báo lỗi hoặc đề xuất tính năng ở đâu?</b></summary>
 
-Tạo [issue](https://github.com/trgkyle/agent-antidetect-browser/issues). Vui lòng ghi phiên bản app (hiện ở cuối menu bên trái) và các bước gây lỗi.
+Tạo [issue](https://github.com/trgkyle/browser-automation/issues). Vui lòng ghi phiên bản app (hiện ở cuối menu bên trái) và các bước gây lỗi.
 </details>
 
 ## Sử dụng có trách nhiệm

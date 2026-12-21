@@ -8,9 +8,9 @@
 
 **English** · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md)
 
-[![Latest release](https://img.shields.io/github/v/release/trgkyle/agent-antidetect-browser?label=Download&color=10b981)](https://github.com/trgkyle/agent-antidetect-browser/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/trgkyle/browser-automation?label=Download&color=10b981)](https://github.com/trgkyle/browser-automation/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078d4)
-[![Downloads](https://img.shields.io/github/downloads/trgkyle/agent-antidetect-browser/total?color=6b7280)](https://github.com/trgkyle/agent-antidetect-browser/releases)
+[![Downloads](https://img.shields.io/github/downloads/trgkyle/browser-automation/total?color=6b7280)](https://github.com/trgkyle/browser-automation/releases)
 
 </div>
 
@@ -18,14 +18,14 @@
 
 ## Download
 
-1. Open the [**latest release**](https://github.com/trgkyle/agent-antidetect-browser/releases/latest).
+1. Open the [**latest release**](https://github.com/trgkyle/browser-automation/releases/latest).
 2. Under **Assets**, download `Browser Automation Setup <version>.exe`.
 3. Run the installer and follow the steps. A desktop shortcut is created for you.
 
 > [!NOTE]
 > If Windows SmartScreen shows "Windows protected your PC", click **More info** → **Run anyway**. The installer is not code-signed yet.
 
-The app checks for new versions on its own and can update itself from inside the app.
+The app checks for new versions on its own and can update itself from inside the app. From time to time an older version stops working and asks you to update; updating is free and takes one click.
 
 ## Features
 
@@ -65,6 +65,20 @@ The app checks for new versions on its own and can update itself from inside the
 - Everything works without an account. Profiles, extensions and files always stay on your computer.
 - Sign in to sync your scripts and proxies between computers and to use the free public proxies.
 
+## Is it safe?
+
+The app contains no viruses, malware or tracking. Every release is checked so you can see for yourself:
+
+- **VirusTotal report**: each [release](https://github.com/trgkyle/browser-automation/releases) lists the installer's **SHA-256** and a link to its VirusTotal scan (70+ antivirus engines).
+- **Check that your file is the real one**: in PowerShell, run the command below and compare the result with the SHA-256 in the release notes. If they match, your file is exactly the one that was scanned.
+
+  ```powershell
+  Get-FileHash "$env:USERPROFILE\Downloads\Browser Automation Setup <version>.exe" -Algorithm SHA256
+  ```
+
+- **About warnings**: the installer is not code-signed yet, so Windows SmartScreen may warn about an "unrecognized app", and once in a while one or two lesser-known engines on VirusTotal may flag it out of caution. This is common for new, unsigned apps (especially ones that control browsers) and does not mean the file is infected. Look at the full VirusTotal report: well-known engines (Microsoft, Kaspersky, ESET, Bitdefender...) report it as clean.
+- Download only from this repository's **Releases** page.
+
 ## Requirements
 
 | | |
@@ -103,7 +117,7 @@ You can point a profile at any folder you choose. Chrome's own default profile f
 <details>
 <summary><b>How do I report a bug or ask for a feature?</b></summary>
 
-Open an [issue](https://github.com/trgkyle/agent-antidetect-browser/issues). Please include the app version (shown at the bottom of the side menu) and the steps to reproduce.
+Open an [issue](https://github.com/trgkyle/browser-automation/issues). Please include the app version (shown at the bottom of the side menu) and the steps to reproduce.
 </details>
 
 ## Responsible use
