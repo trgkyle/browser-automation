@@ -56,6 +56,11 @@ App tự kiểm tra bản mới và cập nhật ngay trong app.
 - Cài tiện ích Chrome một lần, từ Chrome Web Store hoặc file `.crx` / `.zip`, mọi profile đều có.
 - Lưu ảnh, video và file khác trong app để dùng trong kịch bản (VD đăng một ảnh ngẫu nhiên).
 
+### 20 ngôn ngữ
+- Giao diện có English, Tiếng Việt, 简体中文, 한국어, 日本語, Español, Português, Français, Deutsch, Italiano, Nederlands, Русский, Türkçe, العربية, اردو, हिन्दी, বাংলা, Bahasa Indonesia, ไทย, Filipino.
+- Lần đầu mở, app tự chọn theo ngôn ngữ của máy. Đổi bất cứ lúc nào ở **Cài Đặt** hoặc menu ngôn ngữ cuối thanh menu bên trái.
+- Trợ lý AI trả lời, đặt tên kịch bản và ghi nhật ký chạy theo ngôn ngữ bạn chọn.
+
 ### Tài khoản (không bắt buộc)
 - Không cần tài khoản vẫn dùng đầy đủ. Profile, tiện ích và file luôn nằm trên máy bạn.
 - Đăng nhập để đồng bộ kịch bản, proxy giữa các máy và dùng proxy public miễn phí.

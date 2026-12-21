@@ -56,6 +56,11 @@ The app checks for new versions on its own and can update itself from inside the
 - Install Chrome extensions once, from the Chrome Web Store or from a `.crx` / `.zip` file, and they load in every profile.
 - Keep images, videos and other files in the app, and use them in scripts (for example to upload a random image).
 
+### 20 languages
+- The app is available in English, Tiếng Việt, 简体中文, 한국어, 日本語, Español, Português, Français, Deutsch, Italiano, Nederlands, Русский, Türkçe, العربية, اردو, हिन्दी, বাংলা, Bahasa Indonesia, ไทย, Filipino.
+- It follows your computer's language on first launch. Change it any time in **Settings** or from the language menu at the bottom of the side bar.
+- The AI assistant replies, names scripts and writes run logs in the language you choose.
+
 ### Account (optional)
 - Everything works without an account. Profiles, extensions and files always stay on your computer.
 - Sign in to sync your scripts and proxies between computers and to use the free public proxies.
@@ -70,12 +75,10 @@ The app checks for new versions on its own and can update itself from inside the
 
 ## Quick start
 
-1. **Add proxies**: go to **Quản Lý Proxy** (Proxies), click **Thêm proxy** (Add proxy), paste your list, then click **Kiểm tra** (Check).
-2. **Create a profile**: go to **Profiles**, click **Tạo profile** (New profile), pick a browser and a proxy.
-3. **Open it**: click **Mở** (Open). The browser starts with the proxy, language and time zone already set.
-4. **Automate**: go to **Tự Động Hóa** (Automation), click **Tạo kịch bản** (New script) and tell the AI assistant what to do. Then run it on one or more profiles.
-
-> The app's interface is in Vietnamese.
+1. **Add proxies**: open **Proxies**, click **Add proxy**, paste your list, then click **Check**.
+2. **Create a profile**: open **Profiles**, click **New profile**, pick a browser and a proxy.
+3. **Open it**: click **Open**. The browser starts with the proxy, language and time zone already set.
+4. **Automate**: open **Automation**, click **Create script** and tell the AI assistant what to do. Then run it on one or more profiles.
 
 ## FAQ
 
